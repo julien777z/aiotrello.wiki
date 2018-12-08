@@ -12,7 +12,7 @@ board = await Board.from_board("https://trello.com/b/abc123/boardname")
 board = await trello.get_board(lambda b: b.name == "My Board")
 ```
 
-## Notes
+## Note
 * If board.synced is False, most, if not all, attributes will be empty/None
   * If this is the case, either call sync(), or use any other await method
 
@@ -40,7 +40,7 @@ Note: you should consult the Trello API docs to get more information on these fi
 | ------ | ------ | ------ |
 | _coroutine_ sync() | Sync the board with lists and attributes | None |
 | _coroutine_ get_list(lambda) | Get a List by lambda function| List |
-| _coroutine_ get_lists() | Gets all Lists | List<List> |
+| _coroutine_ get_lists() | Gets all Lists | list<List> |
 | _coroutine_ create_list(name, **kwargs) | Creates a List with kwargs from the trello API docs | List |
 | _coroutine_ load_lists() | Loads Lists from Trello | None |
 | _coroutine_ delete() | Deletes the Board | None |
